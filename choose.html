@@ -10,21 +10,23 @@
 <div class="wrap">
   <div class="top"><span class="badge">СТАРТ</span></div>
   <h1>Создание профиля</h1>
-  
-  <p class="dim">Это имя и аватар будут видны во всех четырёх сезонах — в диалогах, в профилях и на табло.</p>
+
+  <p class="dim">Это имя и аватар будут видны во всех пяти сезонах — в диалогах, в профилях и на табло.</p>
   <h2>Ник</h2>
   <input type="text" id="nick" placeholder="Введи ник…" maxlength="16">
   <h2>Аватар</h2>
   <div class="avas">
-    <div class="avaopt" data-ava="🦊">🦊</div>
-    <div class="avaopt" data-ava="🐺">🐺</div>
-    <div class="avaopt" data-ava="🦁">🦁</div>
+    <div class="avaopt" data-ava="1"><img src="avatars/avatar1.png" alt="Аватар 1"></div>
+    <div class="avaopt" data-ava="2"><img src="avatars/avatar2.png" alt="Аватар 2"></div>
+    <div class="avaopt" data-ava="3"><img src="avatars/avatar3.png" alt="Аватар 3"></div>
+    <div class="avaopt" data-ava="4"><img src="avatars/avatar4.png" alt="Аватар 4"></div>
+    <div class="avaopt" data-ava="5"><img src="avatars/avatar5.png" alt="Аватар 5"></div>
   </div>
   <div class="btns">
     <a class="btn primary" href="#" id="save">Сохранить и начать</a>
   </div>
 <script>
-var picked = '🦊';
+var picked = 1;
 document.querySelectorAll('.avaopt').forEach(function(el){
   el.addEventListener('click', function(){
     document.querySelectorAll('.avaopt').forEach(function(x){ x.classList.remove('sel'); });
@@ -42,7 +44,7 @@ document.getElementById('save').addEventListener('click', function(e){
   <div class="btns">
       <a class="btn primary" href="profile.html">Посмотреть профиль</a>
     </div>
-  
+
 </div>
 <script src="char.js"></script>
 </body>
